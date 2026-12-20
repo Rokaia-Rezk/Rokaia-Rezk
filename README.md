@@ -1,106 +1,77 @@
+
+Profile README
+ · MD
 <div align="center">
-
+ 
 # Rokaia Rezk
-
-**Data Scientist · Machine Learning · AI Prompt Engineer**
-
-Turning raw data into models, dashboards, and decisions people can act on.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rokaia-rezk-0761052bb)
+ 
+**Junior Machine Learning Engineer · RAG & Applied ML**
+ 
+Python · FastAPI · scikit-learn
+ 
+I build end-to-end ML systems, from messy data to a working app.
+ 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rokaia-rezk1.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rokaia-rezk-0761052bb)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rzq16575@gmail.com)
-
+ 
 </div>
-
+ 
 ---
-
-## 👋 About
-
-I'm a Computer Science & AI undergraduate (Information Systems, Faculty of Computers and Artificial Intelligence, Damietta University) who builds **end-to-end data and ML solutions**, from cleaning raw data to a deployed app.
-
-I focus on **machine learning, deep learning, and LLM/RAG systems**, and I like projects that start from a real business question and end with something people can actually use. I also teach what I learn: I'm a **Co-Monitor for the Data Science track at MEGA Team (Mansoura)**, helping students go from zero to building their own projects.
-
+ 
+## About
+ 
+I'm a Computer Science & AI student (Information Systems) at the Faculty of Computers and Artificial Intelligence, Damietta University, graduating in 2028. I like projects where I follow the data all the way: cleaning it, choosing and testing a model, explaining its results, and putting it behind something a real user can click.
+ 
+I'm also a Co-Mentor for the Data Science track at Mega Team (Mansoura), where I help beginners go from zero to their first projects.
+ 
 ---
-
-## 🧭 What I Do
-
-| | Focus | Tools |
-|---|---|---|
-| 📊 **Data Analytics** | Cleaning, EDA, KPI dashboards, business insight reports | Python, SQL, Power BI, Tableau, Excel (Power Query, DAX) |
-| 🤖 **Machine Learning** | Classification/regression pipelines, feature engineering, model evaluation, deployment | Pandas, NumPy, Scikit-Learn, Deep Learning, Computer Vision |
-| 🧠 **LLM & Prompt Engineering** | RAG assistants, prompt optimization, LLM alignment, dataset annotation | RAG, LLM workflows, FastAPI, Streamlit |
-
----
-
-## 🚀 Featured Projects
-
+ 
+## Featured projects
+ 
 | Project | What it does | Stack |
 |---|---|---|
-| 🧑‍💼 **[HR Intelligence System](https://github.com/Rokaia-Rezk/HR-Intelligence-System)** | Dataset-agnostic analytics platform. A canonical schema plus an auto-mapping engine cleans and maps any uploaded HR file. Multi-page dashboard (payroll, performance, attendance, recruitment) and a Random Forest **attrition-prediction** model with feature importances and a risk watchlist. | `Python` `Streamlit` `Scikit-Learn` `Pandas` |
-| 🤖 **[Course RAG Assistant](https://github.com/Rokaia-Rezk/course-rag-assistant)** | Retrieval-Augmented Generation assistant that answers questions over course material using a custom retrieval pipeline. | `Python` `RAG` `LLMs` |
-| 📉 **[Telco Customer Churn Prediction](https://github.com/Rokaia-Rezk/Telco-Customer-Churn-Prediction)** | End-to-end churn pipeline for a telecom provider: data cleaning, feature engineering, model training, and evaluation. | `Python` `Jupyter` `Scikit-Learn` |
-| 📊 **[Retail Performance Dashboard](https://github.com/Rokaia-Rezk/retail-performance-dashboard)** | Interactive BI dashboard tracking retail sales, performance trends, and KPIs for data-driven decisions. | `Power BI` `DAX` |
-
+| **[HomeOps](https://github.com/Rokaia-Rezk/HomeOps)** | Home-maintenance platform with 5 user roles. A model triages Arabic service requests by category and urgency: 91.2% category and 94.1% priority accuracy on a 68-case hand-written test set. | `FastAPI` `SQLite` `JWT` `scikit-learn` `pytest` |
+| **[HR Intelligence System](https://github.com/Rokaia-Rezk/HR-Intelligence-System)** | Upload any HR export, even with different column names. An 18-field canonical schema and auto column mapping feed an analytics dashboard and a Random Forest attrition-risk watchlist. | `Streamlit` `scikit-learn` `Pandas` |
+| **[Course RAG Assistant](https://github.com/Rokaia-Rezk/course-rag-assistant)** | Answers questions over three course slide decks with retrieval and a local LLM. Evaluated on 10 questions, with failure cases documented. | `ChromaDB` `Ollama` `FastAPI` `Streamlit` `Docker` |
+| **[Telco Churn Retention Intelligence](https://github.com/Rokaia-Rezk/telco-churn-retention-intelligence)** | Predicts which telecom customers will leave and who is worth a retention offer. Gradient Boosting chosen by PR-AUC, 74% recall at the selected threshold, SHAP explanations, customer segments, 6-page dashboard. | `scikit-learn` `SHAP` `Streamlit` |
+ 
+**Also:** [Retail Performance Dashboard](https://github.com/Rokaia-Rezk/retail-performance-dashboard) (Power BI, 270K transactions).
+ 
 ---
-
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Also:** Deep Learning · Computer Vision · RAG architectures · Advanced Excel · OOP & Data Structures · Vercel · Railway
-
+ 
+## Skills
+ 
+- **Machine learning:** Python, scikit-learn, pandas, NumPy, SHAP, model evaluation
+- **LLMs & RAG:** prompt engineering, retrieval pipelines, ChromaDB, Ollama, LLM evaluation
+- **Backend & deployment:** FastAPI, SQLite, JWT auth, pytest, Docker, Streamlit
+- **Data & BI:** SQL, Power BI, DAX, Power Query, Excel
+ 
 ---
-
-## 💼 Experience
-
-- **Co-Monitor, Data Science Track @ MEGA Team (Mansoura)** *(current)*: mentoring students, designing a structured Beginner → Advanced curriculum, and running hands-on sessions. [See the official announcement](https://www.linkedin.com/posts/megaabrteam-empoweringabrtechminds-shapingabrfutures-ugcPost-7503862794858053632-1idR/)
-- **AI Prompt Engineer & Annotator @ T-Maxx**: prompt optimization, LLM alignment, and dataset structuring under strict validation standards.
-- **Data Analytics Intern @ NTI (Port Said)**: SQL, Python, Power BI, Tableau, and ETL processes.
-- **Volunteer Work**: two years of volunteering in youth and community initiatives, coordinating teams and organizing activities.
-
+ 
+## Experience
+ 
+- **Co-Mentor, Data Science · Mega Team, Mansoura** (Aug 2026 – now, volunteer): co-mentoring beginners on core ML and analytics concepts. [Official announcement](https://www.linkedin.com/posts/megaabrteam-empoweringabrtechminds-shapingabrfutures-ugcPost-7503862794858053632-1idR/)
+- **AI Prompt Engineer & Annotator · T-Maxx International, Beijing (remote)** (Apr 2026 – now): writing and optimizing prompts to evaluate LLM outputs, and annotating text under strict validation standards.
+- **Data Analyst Intern · NTI, Port Said** (2026): SQL and Python data wrangling, Power BI and Excel dashboards.
+ 
 ---
-
-## 🎓 Training & Certifications
-
-- **ITI**: Machine Learning Level 1 and Level 2 (completed)
-- **NTI**: Data Analytics internship, Python & Data Science tracks
-- **NVIDIA Deep Learning Institute**: Deep Learning
-- **Google & ITI**: Build with AI, Masr Edition
-- **Kaggle**: Machine Learning, Deep Learning, Computer Vision, Pandas, NumPy, RAG/LLM
-
+ 
+## Training
+ 
+- **ITI:** AI & Machine Learning Foundations (Level 1) and Applied AI Development: Computer Vision, NLP, LLMs & RAG (Level 2)
+- **NTI × ITIDA:** Advanced Data Analytics, and Programming Using Python
+- **NVIDIA Deep Learning Institute:** Getting Started with Deep Learning
+- **Google × ITI:** Build with AI, Masr Edition
+ 
 ---
-
-## 🎯 Currently
-
-- 👩‍🏫 Mentoring the Data Science track at MEGA Team
-- 🧠 Going deeper into Deep Learning and RAG/LLM systems
-- 🧪 Building more end-to-end ML projects that combine business insight with technical depth
-
----
-
-## 🤝 Open To
-
-- **Data analysis**: dashboards, EDA, and insight reports
-- **Machine learning**: from data prep to deployment
-- **Data annotation & prompt engineering**: LLM training and evaluation datasets
-- **Mentoring**: study groups, bootcamps, and onboarding
-
-Small, well-defined tasks or larger end-to-end projects, both welcome.
-
----
-
+ 
+## Open to
+ 
+Internships and junior roles in machine learning, AI engineering and data science.
+ 
 <div align="center">
-
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/rokaia-rezk-0761052bb) · [rzq16575@gmail.com](mailto:rzq16575@gmail.com) · [Portfolio](https://portfolio-rokaia-rezk1.vercel.app/)
-
+ 
+📫 [Portfolio](https://portfolio-rokaia-rezk1.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rokaia-rezk-0761052bb) · [rzq16575@gmail.com](mailto:rzq16575@gmail.com)
+ 
 </div>
