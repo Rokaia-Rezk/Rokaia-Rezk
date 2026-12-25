@@ -31,12 +31,12 @@ I'm also a Co-Mentor for the Data Science track at Mega Team (Mansoura), where I
  
 | Project | What it does | Stack |
 |---|---|---|
-| **[HomeOps](https://github.com/Rokaia-Rezk/HomeOps)** | Home-maintenance platform with 5 user roles. A model triages Arabic service requests by category and urgency: 91.2% category and 94.1% priority accuracy on a 68-case hand-written test set. | `FastAPI` `SQLite` `JWT` `scikit-learn` `pytest` |
+| **[HomeOps](https://github.com/Rokaia-Rezk/HomeOps)** | Home-maintenance platform with 5 user roles. A model triages Arabic service requests by category and urgency: 91.2% category and 94.1% priority accuracy on a 68-case hand-written test set (87.5% for both on its 24 blind cases). | `FastAPI` `SQLite` `JWT` `scikit-learn` `pytest` |
 | **[HR Intelligence System](https://github.com/Rokaia-Rezk/HR-Intelligence-System)** | Upload any HR export, even with different column names. An 18-field canonical schema and auto column mapping feed an analytics dashboard and a Random Forest attrition-risk watchlist. | `Streamlit` `scikit-learn` `Pandas` |
 | **[Course RAG Assistant](https://github.com/Rokaia-Rezk/course-rag-assistant)** | Answers questions over three course slide decks with retrieval and a local LLM. Evaluated on 10 questions, with failure cases documented. | `ChromaDB` `Ollama` `FastAPI` `Streamlit` `Docker` |
 | **[Telco Churn Retention Intelligence](https://github.com/Rokaia-Rezk/telco-churn-retention-intelligence)** | Predicts which telecom customers will leave and who is worth a retention offer. Gradient Boosting chosen by PR-AUC, 74% recall at the selected threshold, SHAP explanations, customer segments, 6-page dashboard. | `scikit-learn` `SHAP` `Streamlit` |
  
-**Also:** [Retail Performance Dashboard](https://github.com/Rokaia-Rezk/retail-performance-dashboard) (Power BI, 270K transactions).
+**Also:** [Retail Performance Dashboard](https://github.com/Rokaia-Rezk/retail-performance-dashboard) (Power BI, 270K transactions) · [Secure File Protector](https://github.com/Rokaia-Rezk/secure-file-protector-) (group project: threat model, security fixes and web app).
  
 ---
  
